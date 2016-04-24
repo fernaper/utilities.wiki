@@ -146,10 +146,31 @@ Given a string and a character, return a substring from the first position (*inc
 Given a text and a character, returns the number of times that the character appears. 
 - Complexity: *O = n*
 
-'unsigned int u_countChar (const std::string &text, const char separator);'
+`unsigned int u_countChar (const std::string &text, const char separator);`
 
 **WORDS = Number of Words**
 Given a text and a separator, returns the number of words separeted by the separator.
 If comes an string with only the separator it will return 2 (becouse exist two empty sides)
+- Complexity: *O = n*
 
-'unsigned int u_words (const std::string &text, const char separator);'
+`unsigned int u_words (const std::string &text, const char separator);`
+
+***
+###16. SPLIT
+
+Given an empty array of strings, a text, the maximum number of words, and the separator, it will give out an array with one word in each position.
+Also it will return the number of words that he use.
+
+*Warning: If you use this method a lot or need to be really efficient and comfortable, perhaps you should use the library UtilitiesV.h*
+
+- Complexity: *O = n log(n)*
+
+`unsigned int u_split (std::string array[], std::string text, const unsigned int words, const char separator);`
+
+`unsigned int u_split (std::string array[], std::string text, const char separator);`
+
+`unsigned int u_split (std::string array[], std::string text);`
+
+***
+###17. DSPLIT
+
