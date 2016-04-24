@@ -12,9 +12,9 @@ If you have any problems with `#import <vector>`, the library **UtilitiesV.h** a
 To know what gives you exactly this library, I will present all existing methods created to date along with a brief explanation.
 
 If you think you should add some functionality to this library, do not hesitate to mention it through my email.
-***
+
 ## Methods
-***
+
 ###1. Operators
 
 **string == char[ ]**
