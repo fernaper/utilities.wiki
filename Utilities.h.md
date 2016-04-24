@@ -1,7 +1,9 @@
 #Utilities.h
 
 By: TheCorPlay
+
 E-Mail: thecorplay@gmail.com
+
 Current version: v0.1.2-beta
 ***
 A completely independent version of other libraries.
