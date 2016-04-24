@@ -44,7 +44,7 @@ Given a string and an array of chars, it modifies the array with all the string.
 It may fail with error if the array is smaller than the text.
 - Complexity: *O = n*
 
-`void u_stoc (const std::string &text, char list []);`
+`std::vector<char> u_stoc (const std::string &text)`
 
 ***
 ###3. DIGITS
@@ -166,7 +166,7 @@ If comes an string with only the separator it will return 2 (becouse exist two e
 Given an empty array of strings, a text, the maximum number of words, and the separator, it will give out an array with one word in each position.
 Also it will return the number of words that he use.
 
-*Warning: If you use this method a lot or need to be really efficient and comfortable, perhaps you should use the library UtilitiesV.h*
+*Warning: If you use this method a lot or need to be really efficient and comfortable, dont use this 3 first methdos*
 
 - Complexity: *O = n log(n)*
 
@@ -176,6 +176,14 @@ Also it will return the number of words that he use.
 
 `unsigned int u_split (std::string array[], std::string text);`
 
+*This is the most comfortable and efficient method to split (it use vector)*
+
+- Complexity: *O = n^2*
+
+*Because it is searching for all the characters in the separator (if you only pass a char it is O = n)*
+
+`std::vector<std::string> u_split(std::string input, std::string separators);`
+
 ***
 ###17. DSPLIT
 
@@ -184,11 +192,15 @@ It will return a string with all the array concatenated and separated by the sep
 
 *Warning: If you use this method a lot or need to be really efficient and comfortable, perhaps you should use the library UtilitiesV.h*
 
+- Complexity: *O = n^2*
+
+*Because it is searching for all the characters in the separator (if you only pass a char it is O = n)*
+
+`std::string u_dsplit (const std::vector<std::string> &r, const std::string &separator);`
+
 - Complexity: *O = n*
 
 `std::string u_dsplit (std::string array[], unsigned int count, const char separator);`
-
-`std::string u_dsplit (std::string array[], unsigned int count);`
 
 ***
 ###18. SEARCH
