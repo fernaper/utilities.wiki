@@ -48,7 +48,8 @@ This is a supported library and he is currently working with two different versi
 ***
 ### HELP
   
-	If you want to help to create a better library send me an e-mail with some code you want to see here.
+	If you want to help to create a better library send me an e-mail with
+	some code you want to see here.
 	Of course all credits for these methods will be yours.
 	Also you could contact me if you find some bugs.
 	It will help a lot.
