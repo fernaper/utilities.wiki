@@ -12,6 +12,8 @@ To know what gives you exactly this library, I will present all existing methods
 
 If you think you should add some functionality to this library, do not hesitate to mention it through my email.
 
+Also if you want to see the code, [**Click here**](https://github.com/TheCorPlay/utilities/blob/master/Utilities.h)
+
 ## Methods
 
 ###1. Operators
