@@ -200,4 +200,5 @@ The method returns if you found it or not.
 - Complexity: *O = log(n)*
 
 `template <class TYPE>`
+
 `bool u_search(TYPE list[], TYPE search, int count, int &pos);`
