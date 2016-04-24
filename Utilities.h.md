@@ -9,79 +9,147 @@ If you think you should add some functionality to this library, do not hesitate 
 ***
 ## Methods
 ***
-###Operators
+###1. Operators
 
 **string == char[ ]**
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `bool operator== (const std::string &text, const char list[]);`
 
 **string != char[ ]**
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `bool operator!= (const std::string &text, const char list[]);`
 
 **string << string**
 Concatenate a string with other string.
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `std::string operator<< (std::string &text, const std::string &add);`
 
 **string << string**
 Concatenate a string with a single char.
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `std::string operator<< (std::string &text, char add);`
 
 ***
-### STOC = String to char
+###2. STOC = String to char
 Given a string and an array of chars, it modifies the array with all the string. 
 It may fail with error if the array is smaller than the text.
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `void u_stoc (const std::string &text, char list []);`
 
 ***
-### DIGITS
+###3. DIGITS
 Given a number return the how many digits have this number
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `int u_digits (int number);`
 
 ***
-### SQRT = Square Root
+###4. SQRT = Square Root
 Given a number return its square root.
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `double u_sqrt (int number);`
 
 ***
-### PRIME
+###5. PRIME
 Returns if a given integer number its prime or not.
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `bool u_prime (int p);`
 
 ***
-### EXPONENTS
+###6. EXPONENTS
 Given two integers (the base and the exponent) returns a to the power of b.
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `long int u_exponents(int a, int b);`
 
 ***
-### ISDIGIT
+###7. ISDIGIT
 Given a string, return if is a digit or not.
-- Complexity:
-*O = n*
+- Complexity: *O = n*
 
 `bool u_isDigit (std::string text);`
+
+***
+###8. CSTOI = Controlled String to Int
+Given a string returns an integer ignoring any other character.
+- Complexity: *O = n*
+
+`int u_cstoi (const std::string &text);`
+
+***
+###9. STOI = String to int
+Given a string returns an integer.
+
+*Warning: Do not control whether or not a number. If it is not a number transforms it into its ASCII code*
+- Complexity: *O = n*
+
+`int u_stoi (const std::string &text);`
+
+***
+###10. STUI = Controlled string to unsigned int
+Given a string returns an unsigned integer ignoring any other character.
+- Complexity: *O = n*
+
+`unsigned int u_stui (const std::string &text);`
+
+***
+###11. STOD = Controlled string to double
+Given a string and a char (that char means with what symbol start the decimal part).
+Returns the equivalents double.
+- Complexity: *O = n*
+
+`double u_stod (const std::string &text, const char decimal);`
+
+***
+###12. ITOSTR = Integer to string
+Given an integer, return the equivalent string.
+- Complexity: *O = n*
+
+`std::string u_itostr (int number);`
+
+***
+###13. ERASEAll
+
+**(string,char)**
+
+Given a string and a separator, erase from the string all the aparitions of the separator.
+- Complexity: *O = n*
+
+`std::string u_eraseAll (const std::string &text, const char separator);`
+
+**(string,string)**
+
+Given a text and a separator, erase from the string all the aparitions of each character of the separator.
+- Complexity: *O = n^2*
+
+*Because it is searching for all the characters in the separator (if you only pass a char it is O = n)*
+
+`std::string u_eraseAll (const std::string &text, const std::string &separator);`
+ 
+***
+###14. SUBSTOC = Substring to character
+Given a string and a character, return a substring from the first position (*included*) to the character (*excluded*).
+- Complexity: *O = n*
+
+`std::string u_substoc (const std::string &text, const char character);`
+
+***
+###15. COUNT
+**COUNTC = Count Characters**
+Given a text and a character, returns the number of times that the character appears. 
+- Complexity: *O = n*
+
+'unsigned int u_countChar (const std::string &text, const char separator);'
+
+**WORDS = Number of Words**
+Given a text and a separator, returns the number of words separeted by the separator.
+If comes an string with only the separator it will return 2 (becouse exist two empty sides)
+
+'unsigned int u_words (const std::string &text, const char separator);'
