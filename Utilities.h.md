@@ -1,11 +1,15 @@
 #Utilities.h
 
+By: TheCorPlay
+E-Mail: thecorplay@gmail.com
+Current version: v0.1.2-beta
+***
 A completely independent version of other libraries.
 If you have any problems with `#import <vector>`, the library **UtilitiesV.h** always be a better option, but if you're working on a small project and do not want to mess it with `#imports` that almost never going to use, this library is your solution.
 ***
 To know what gives you exactly this library, I will present all existing methods created to date along with a brief explanation.
 
-If you think you should add some functionality to this library, do not hesitate to mention it through my email thecorplay@gmail.com
+If you think you should add some functionality to this library, do not hesitate to mention it through my email.
 ***
 ## Methods
 ***
@@ -174,3 +178,24 @@ Also it will return the number of words that he use.
 ***
 ###17. DSPLIT
 
+Given an array of strings, the number of words of the array and a separator.
+It will return a string with all the array concatenated and separated by the separator.
+
+*Warning: If you use this method a lot or need to be really efficient and comfortable, perhaps you should use the library UtilitiesV.h*
+
+- Complexity: *O = n*
+
+`std::string u_dsplit (std::string array[], unsigned int count, const char separator);`
+
+`std::string u_dsplit (std::string array[], unsigned int count);`
+
+***
+###18. SEARCH
+Given an array of any type, something that you are searching on the array (Binary Search), the space who we search and an empty postion.
+The variable pos returns the position where it is or should be if not found.
+The method returns if you found it or not.
+
+- Complexity: *O = log(n)*
+
+`template <class TYPE>`
+`bool u_search(TYPE list[], TYPE search, int count, int &pos);`
