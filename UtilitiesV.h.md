@@ -4,7 +4,7 @@
 
 **E-Mail:** *thecorplay@gmail.com*
 
-**Current version:** *v0.1.4-beta*
+**Current version:** *v0.1.5-beta*
 ***
 If you have any problems with `#import <vector>` you cold use the library [**Utilities.h**](https://github.com/TheCorPlay/utilities/releases) instead of this, but if you're working in a bigger proyect this library could be a better option.
 ***
