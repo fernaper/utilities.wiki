@@ -10,7 +10,7 @@ This is a supported library and he is currently working with two different versi
 ***
  	By: TheCorPlay
  	E-Mail: thecorplay@gmail.com
- 	Current version: v0.1.4-beta
+ 	Current version: v0.1.6 - RC (Release Candidate)
 ***
 	Since the v0.1.2-beta the library Utilities.h change the name to UtilitiesV.h
 	This is because from now on, the library Utilities.h imports the library vector.
