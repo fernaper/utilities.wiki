@@ -152,6 +152,7 @@ Given a string and a character, return a substring from the first position (*inc
 Given a text with which we work, a separator and a text to be inserted.
 When it detects a character in the text where we work, found in the separator adds after that character, the separator text.
 - Complexity: *O = n^3; n^3 = text.length() * separator.length() * insert.length()*
+*Most of the time , insert.length ( ) == 1 and separator.length() is a sort string. So its near to O(n).*
 
 `std::string u_insertSeparator (const std::string &text, const std::string &insert, const std::string separator);`
 
