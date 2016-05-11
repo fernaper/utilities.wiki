@@ -4,7 +4,7 @@
 
 **E-Mail:** *thecorplay@gmail.com*
 
-**Current version:** *v0.1.5-beta*
+**Current version:** *v0.1.6 - RC (Release Candidate)*
 ***
 If you have any problems with `#import <vector>` you cold use the library [**Utilities.h**](https://github.com/TheCorPlay/utilities/releases) instead of this, but if you're working in a bigger proyect this library could be a better option.
 ***
@@ -148,7 +148,15 @@ Given a string and a character, return a substring from the first position (*inc
 `std::string u_substoc (const std::string &text, const char character);`
 
 ***
-###15. COUNT
+###15. INSERT SEPARATOR
+Given a text with which we work, a separator and a text to be inserted.
+When it detects a character in the text where we work, found in the separator adds after that character, the separator text.
+- Complexity: *O = n^3; n^3 = text.length() * separator.length() * insert.length()*
+
+`std::string u_insertSeparator (const std::string &text, const std::string &insert, const std::string separator);`
+
+***
+###16. COUNT
 **COUNTC = Count Characters**
 Given a text and a character, returns the number of times that the character appears. 
 - Complexity: *O = n*
@@ -163,7 +171,7 @@ If comes an string with only the separator it will return 2 (becouse exist two e
 `unsigned int u_words (const std::string &text, const char separator);`
 
 ***
-###16. SPLIT
+###17. SPLIT
 
 Given an empty array of strings, a text, the maximum number of words, and the separator, it will give out an array with one word in each position.
 Also it will return the number of words that he use.
@@ -187,7 +195,7 @@ Also it will return the number of words that he use.
 `std::vector<std::string> u_split(std::string input, std::string separators);`
 
 ***
-###17. DSPLIT
+###18. DSPLIT
 
 Given an array of strings, the number of words of the array and a separator.
 It will return a string with all the array concatenated and separated by the separator.
@@ -205,7 +213,7 @@ It will return a string with all the array concatenated and separated by the sep
 `std::string u_dsplit (std::string array[], unsigned int count, const char separator);`
 
 ***
-###18. SEARCH
+###19. SEARCH
 Given an array of any type, something that you are searching on the array (Binary Search), the space who we search and an empty postion.
 The variable pos returns the position where it is or should be if not found.
 The method returns if you found it or not.
