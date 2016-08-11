@@ -6,7 +6,7 @@
 
 **Current version:** *v0.1.6 - RC (Release Candidate)*
 ***
-If you have any problems with `#import <vector>` you cold use the library [**Utilities.h**](https://github.com/TheCorPlay/utilities/releases) instead of this, but if you're working in a bigger proyect this library could be a better option.
+If you have any problems with `#import <vector>` you could use the library [**Utilities.h**](https://github.com/TheCorPlay/utilities/releases) instead of this, but if you're working in a bigger proyect this library could be a better option.
 ***
 To know what gives you exactly this library, I will present all existing methods created to date along with a brief explanation.
 
