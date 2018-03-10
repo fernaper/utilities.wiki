@@ -1,8 +1,8 @@
 #Utilities.h
 
-**By:** *TheCorPlay*
+**By:** *Fernando Pérez*
 
-**E-Mail:** *thecorplay@gmail.com*
+**E-Mail:** *fernaperg@gmail.com*
 
 **Current version:** *v0.1.2-beta*
 ***
